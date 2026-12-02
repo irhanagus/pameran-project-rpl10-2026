@@ -1,0 +1,39 @@
+body{
+    background-image: url('../FADLI_sas1/images/bc\ siswa.jfif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+}
+.kotak{
+    width: 400px;
+    height: 500px;
+    background-color: #722F37;
+    animation:bergerak 3s infinite;
+    border-radius: 10px;
+    transition: 0,3s;
+}
+.kotak :hover{
+    transform: translateY(-8px);
+}
+.kotak img{
+    width: 150px;
+    height: auto;
+    border-radius: 50%;
+}
+button{
+    background-color: rgb(145, 25, 25);
+    color: rgb(41, 233, 240);
+    width: 200px;
+    height: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    border-radius: 10px;
+    transition: 0,5s;
+    transform: translateY(-4px);
+}
+button:hover{
+    background-color: burlywood;
+        color: rgb(12, 12, 12);
+        transform: translateY(-6);
+}
