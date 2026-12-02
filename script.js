@@ -5,7 +5,7 @@
    atau alamat website (contoh: "https://budi.github.io/portofolio").
    ===================================================== */
 const karya = [
-  { nama: "Aisyah Rodiatul Mukmin", judul: "Judul Project", link: "siswa/aisyah-rodiatul-mukmin/index.html" },
+  { nama: "Aisyah Rodiatul Mukmin", judul: "Judul Project", link: "siswa/aisyah-rodiatul-mukmin/beranda.html" },
   { nama: "Arwinda Nasution", judul: "Judul Project", link: "siswa/arwinda-nasution/index.html" },
   { nama: "Aura Humaira Putri", judul: "Judul Project", link: "siswa/aura-humaira-putri/index.html" },
   { nama: "Dimas Arrifqi Rio Saputra", judul: "Judul Project", link: "siswa/dimas-arrifqi-rio-saputra/index.html" },
