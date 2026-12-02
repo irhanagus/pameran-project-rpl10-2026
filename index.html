@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pameran Karya Web | Kelas X RPL</title>
+  <meta name="description" content="Kumpulan hasil project website siswa kelas X RPL. Pilih satu karya dan buka langsung.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Pameran Karya X RPL">
+      <span class="brand-mark" aria-hidden="true"></span>
+      Galeri X RPL
+    </a>
+    <nav aria-label="Navigasi utama">
+      <a href="#karya">Karya</a>
+      <a href="#tentang">Tentang</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="hero-kicker">Pameran project semester ini</p>
+        <h1>Karya website<br>kelas X RPL</h1>
+        <p class="hero-lead">
+          <span id="totalCount">15</span> siswa, <span>satu</span> project masing-masing.
+          Pilih sebuah karya dan buka langsung di tab baru.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#karya">Jelajahi karya</a>
+          <button class="btn btn-ghost" id="randomBtn" type="button">Buka karya acak</button>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="frame f1"><div class="shot s-a"><div class="chrome"><i></i><i></i><i></i></div><div class="canvas"><b class="bar w60"></b><b class="bar w40"></b><b class="block"></b></div></div></div>
+        <div class="frame f2"><div class="shot s-b"><div class="chrome"><i></i><i></i><i></i></div><div class="canvas"><b class="bar w40"></b><b class="bar w60"></b><b class="block"></b></div></div></div>
+        <div class="frame f3"><div class="shot s-c"><div class="chrome"><i></i><i></i><i></i></div><div class="canvas"><b class="bar w60"></b><b class="bar w40"></b><b class="block"></b></div></div></div>
+      </div>
+    </section>
+
+    <!-- GALERI -->
+    <section class="gallery" id="karya" aria-labelledby="galeriJudul">
+      <div class="gallery-head">
+        <div>
+          <h2 id="galeriJudul">Semua karya</h2>
+          <p class="muted" id="resultInfo" aria-live="polite">Menampilkan 15 dari 15 karya</p>
+        </div>
+        <label class="search">
+          <span class="sr-only">Cari karya atau nama siswa</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input type="search" id="searchInput" placeholder="Cari nama atau judul karya" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="grid" id="grid"></div>
+
+      <div class="empty" id="empty" hidden>
+        <p>Tidak ada karya yang cocok dengan pencarian Anda.</p>
+        <button class="btn btn-ghost" id="resetBtn" type="button">Hapus pencarian</button>
+      </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="about" id="tentang">
+      <h2>Tentang pameran ini</h2>
+      <p>
+        Setiap karya dibuat oleh siswa kelas X Rekayasa Perangkat Lunak menggunakan
+        HTML, CSS, dan JavaScript. Klik kartu mana pun untuk melihat hasil akhirnya.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Kelas X RPL &middot; Tahun ajaran 2026/2027</p>
+    <a href="#top">Kembali ke atas</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
